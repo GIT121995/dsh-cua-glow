@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Computer use glow",
+    "description": "Glow and floating light particles around the whole screen while DSH operates the computer, with a virtual pointer for pointer actions. Toggle Show operation animations in Plugins → Computer use → Preferences; off keeps a static border and pointer. Windows x64 only."
+  }
+}

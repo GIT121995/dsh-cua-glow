@@ -1,0 +1,62 @@
+{
+  "name": "@local/dsh-cua-glow",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Full-screen glowing border with floating particles and a virtual pointer for DSH Computer Use.",
+  "license": "MIT",
+  "author": "GIT121995",
+  "homepage": "https://github.com/GIT121995/dsh-cua-glow#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GIT121995/dsh-cua-glow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GIT121995/dsh-cua-glow/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "computer-use",
+    "cua",
+    "screen-glow",
+    "particles",
+    "windows"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./animator": "./animator.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "animator.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "LICENSE.upstream",
+    "LICENSE",
+    "native/bin/win32-x64/*",
+    "native/build.mjs",
+    "native/Package.swift",
+    "native/macos",
+    "native/window-border",
+    "native/windows"
+  ],
+  "scripts": {
+    "build:native": "node native/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

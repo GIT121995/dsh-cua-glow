@@ -1,0 +1,19 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cuaGlowRing" x1="5" y1="6" x2="31" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#79D7FF"/>
+      <stop offset="0.52" stop-color="#4B92F5"/>
+      <stop offset="1" stop-color="#5269E1"/>
+    </linearGradient>
+    <linearGradient id="cuaGlowPointer" x1="18" y1="15" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8F3FF"/>
+      <stop offset="0.48" stop-color="#9AD9FF"/>
+      <stop offset="1" stop-color="#6EA8F5"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="7" width="26" height="21" rx="6" stroke="url(#cuaGlowRing)" stroke-width="5" opacity=".2"/>
+  <rect x="5" y="7" width="26" height="21" rx="6" stroke="url(#cuaGlowRing)" stroke-width="1.8"/>
+  <path d="M17.7 14.8 29.1 21.4 24 22.7 21 27.7Z" fill="url(#cuaGlowPointer)" stroke="#3F78E5" stroke-width="1.1" stroke-linejoin="round"/>
+  <circle cx="30" cy="8.3" r="1.2" fill="#7AD7FF"/>
+  <circle cx="32.3" cy="11.6" r=".7" fill="#7AD7FF" opacity=".65"/>
+</svg>
