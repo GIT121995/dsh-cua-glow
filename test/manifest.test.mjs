@@ -10,7 +10,7 @@ const read = path => readFileSync(join(root, path), 'utf8')
 const pkg = JSON.parse(read('package.json'))
 
 test('bundle manifest exposes the Host entry, locales, icon, and patch', () => {
-  assert.equal(pkg.name, '@local/dsh-cua-glow')
+  assert.equal(pkg.name, 'dsh-cua-glow')
   assert.equal(pkg.type, 'module')
   assert.equal(pkg.exports['.'], './index.js')
   assert.equal(pkg.exports['./locale/*.json'], './locale/*.json')
@@ -28,7 +28,7 @@ test('bundle manifest exposes the Host entry, locales, icon, and patch', () => {
 test('bundle patch takes over from the inert built-in animation row', () => {
   const patch = read('cordis.patch.yml')
   assert.match(patch, /- id: cua-animations\n  disabled: true/)
-  assert.match(patch, /- insert:\n\s+- id: cua-glow\n\s+name: '@local\/dsh-cua-glow'/)
+  assert.match(patch, /- insert:\n\s+- id: cua-glow\n\s+name: dsh-cua-glow/)
   assert.match(patch, /inject: \[cuaEnabled\]/)
 })
 

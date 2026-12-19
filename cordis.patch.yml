@@ -2,5 +2,5 @@
   disabled: true
 - insert:
     - id: cua-glow
-      name: '@local/dsh-cua-glow'
+      name: dsh-cua-glow
       inject: [cuaEnabled]

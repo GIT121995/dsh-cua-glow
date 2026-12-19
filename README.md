@@ -4,6 +4,16 @@
 
 插件监听 DSH Host 的 `cua/operation-prepare`、`cua/operation-submit` 与清理事件，并驱动原生 animator，不修改 CUA 的输入逻辑，不采集屏幕内容，也不发起网络请求。
 
+## 安装
+
+要求：DeepSeek Harness `0.3.0-rc.2`、Windows x64。
+
+```powershell
+dsh plugin --profile web add dsh-cua-glow
+```
+
+安装后重启 `dsh web`，在侧边栏 **插件** 中确认已启用「自动电脑操作」与「电脑操作发光特效」。
+
 ## 使用
 
 - 在 DSH 侧边栏打开 **插件**，确认已启用「自动电脑操作」和「电脑操作发光特效」。

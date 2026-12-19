@@ -1,5 +1,5 @@
 {
-  "name": "@local/dsh-cua-glow",
+  "name": "dsh-cua-glow",
   "version": "0.1.0",
   "private": false,
   "type": "module",
