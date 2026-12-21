@@ -1,5 +1,7 @@
 # 电脑操作发光特效
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 为 DeepSeek Harness 的自动电脑操作（Computer Use）补上桌面视觉反馈：操作时整块屏幕的四边亮起钴蓝色发光边框，边框内侧有 24 个沿四边漂浮、明灭的蓝白粒子；指针操作前出现虚拟指针，点击、拖拽和移动带有动画。
 
 插件监听 DSH Host 的 `cua/operation-prepare`、`cua/operation-submit` 与清理事件，并驱动原生 animator，不修改 CUA 的输入逻辑，不采集屏幕内容，也不发起网络请求。
@@ -52,3 +54,7 @@ node native/build.mjs
 ## 回滚
 
 在 DSH 插件管理中禁用或卸载「电脑操作发光特效」即可；卸载会停止 animator 进程。上游代码的 MIT 许可和归属见 `LICENSE.upstream` 与 `THIRD-PARTY-NOTICES.md`。
+
+## License
+
+本仓库原创代码采用 **MITNC-1.0（MIT + NO CLAUDE）**，source-available（非 OSI 开源许可）。详见 [LICENSE](LICENSE)，背景见 [the-shop/mitnc](https://github.com/the-shop/mitnc)。改编自 `@deepseek-ai/dsh-cua-animations` 的上游代码仍按 MIT 许可，归属与许可声明见 `LICENSE.upstream` 与 `THIRD-PARTY-NOTICES.md`。
